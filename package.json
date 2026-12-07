@@ -1,0 +1,13 @@
+
+{
+  "name": "chatnova-server",
+  "version": "1.0.0",
+  "description": "ChatNova AI Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
